@@ -55,9 +55,12 @@ class _RegisterPageState extends State<RegisterPage> {
 
     setState(() => _count++);
 
-    ScaffoldMessenger.of(
-      context,
-    ).showSnackBar(SnackBar(content: Text('Registered: $name ($id)')));
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(
+        duration: const Duration(seconds: 10),
+        content: Text('Registered: $name ($id)'),
+      ),
+    );
 
     for (final c in [_name, _id, _email, _year]) {
       c.clear();
