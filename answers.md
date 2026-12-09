@@ -1,3 +1,10 @@
+# Lab L3 · answers.md (TH)
+
+ชื่อ-สกุล: Achira Kansuwan
+รหัสนักศึกษา: 67111823
+ลิงก์ repo: https://github.com/achiraka-create/lab03_register
+
+
 Q1 · Requirement → โค้ด
 เลือก AC3 ในฟังก์ชัน validateStudentId() บรรทัดที่ 29 ตรวจสอบว่าเป็นตัวเลขหรือไม่ และบรรทัดที่ 31–33 ตรวจสอบความยาว 7–10 หลัก โดยมี Test AC3: 6 and 11 digits are rejected, 7 and 10 are OK ตรวจสอบความยาว
 
