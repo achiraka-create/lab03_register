@@ -18,17 +18,19 @@ Q3 · ลำดับการตรวจและค่าขอบ
 - Year: 0 ไม่ผ่าน และ 1 ผ่าน
 - Student ID: 6 หลักไม่ผ่าน และ 7 หลักผ่าน
 เลือกค่าเหล่านี้เพราะเป็นค่าที่อยู่ตรงขอบเขตระหว่างข้อมูลที่ยอมรับและไม่ยอมรับ
-ตารางทดสอบ
-ประเภท	Input หรือการกระทำ	ผลที่คาดหวัง	ผลจริงจาก GitHub Actions
-AC1	ทุกช่องว่าง	Required 4 ช่อง ไม่มี SnackBar	ผ่าน
-AC2	Name Nok	Registered: Nok (6612345)	ผ่าน
-AC3	ID 66a2345	Digits only	ผ่าน
-AC3	ID 661234	Must be 7–10 digits	ผ่าน
-AC4	Email nok@mail	Invalid email	ผ่าน
-AC5	Year 0 และ 9	Must be 1–8	ผ่าน
-AC5	Year 1 และ 8	ยอมรับข้อมูล	ผ่าน
-AC6	กรอกถูกทุกช่อง	แสดง SnackBar ล้างข้อมูล และ Registered: 1	ผ่าน
-สรุปผล GitHub Actions: ผ่าน 13/13 Tests
+## ตารางทดสอบ
 
+| ประเภท | Input หรือการกระทำ | ผลที่คาดหวัง | ผลจริงบน Emulator |
+|---|---|---|---|
+| AC1 | ทุกช่องว่าง | Required 4 ช่อง | แสดง Required ทั้ง 4 ช่อง ไม่มี SnackBar (ผ่าน) |
+| AC2 | Name “ Nok ” | Registered: Nok (6612345) | แสดงข้อความโดยตัดช่องว่างออก (ผ่าน) |
+| AC3 | ID 66a2345 | Digits only | Digits only (ผ่าน) |
+| AC3 | ID 661234 | Must be 7–10 digits | Must be 7–10 digits (ผ่าน) |
+| AC4 | Email nok@mail | Invalid email | Invalid email (ผ่าน) |
+| AC5 | Year 0 และ 9 | Must be 1–8 | แสดง Error ทั้งสองค่า (ผ่าน) |
+| AC5 | Year 1 และ 8 | ยอมรับข้อมูล | ลงทะเบียนสำเร็จทั้งสองค่า (ผ่าน) |
+| AC6 | กรอกถูกทุกช่อง | แสดง SnackBar ล้างข้อมูล และเพิ่มตัวนับ | ทำงานตรงตามที่กำหนด (ผ่าน) |
+
+สรุปผล: ทดสอบบน Emulator ผ่านทุกกรณี และ GitHub Actions ผ่าน 13/13 Tests
 การใช้ AI
 ใช้ ChatGPT ช่วยอธิบายโค้ด แก้ไข Error แนะนำขั้นตอนการทดสอบ และช่วยเรียบเรียงคำตอบ โดยผมเป็นผู้รันโปรแกรมและตรวจสอบผลด้วยตนเอง
